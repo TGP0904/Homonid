@@ -1,0 +1,11 @@
+This workspace encompasses all areas of my life. Below are the following areas I would like to improve on so that I can be the best version of myself
+- 10 Physical - Focus on all aspects of physical health and well-being
+- 20 Intellectual - Focus on tangible knowledge that can be applied to real life
+	- [[Mathematics MOC]] 
+- 30 Mental - Focus on all aspects of mental strength (including but not limited to: memory, creativity, thinking)
+- 40 Social - Focus on the relations I build with people as well as their skillsets
+- 50 Financial - Finance side of my life (Income streams, net worth, investments, budget planning etc.)
+- 60 Reflections - Reflections on events/interactions I've had with people
+- 70 Project - A list of projects that I am involved in or committed to
+- 80 Time Management - Tasks, To-Do lists, Reminders etc.
+- 90 Templates - just some templates

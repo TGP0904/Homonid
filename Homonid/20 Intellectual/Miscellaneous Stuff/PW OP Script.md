@@ -1,0 +1,66 @@
+
+- Speaker 1 - Jayden 
+	- Before I begin, let me ask you a question. If you saw your neighbour being abused, would you speak up? Most of us probably would. But what if speaking up meant potentially losing your job, your home, and even your legal right to remain in the country? 
+	- 👾Good morning assessors, I am Jayden and I am part of 👾NY140. Today, our group will be addressing the issue of encouraging Migrant Domestic Workers, or MDWs, in Singapore to report abuse. 👾Firstly, I will be giving a brief introduction of our topic. Then, Ashley will explain the root causes of why many MDWs hesitate to report abuse. Following that, Tristan will provide an overview of our strategies, as well as an explanation of the first part of our first strategy. Following that, Guan Ming will explain the second part of our first strategy, and Colette will bring it home with an explanation of our second strategy. Now you may be wondering, why is this such a prominent issue in Singapore?
+	- Well, since 2016, the Ministry of Manpower has received an average of 👾259 reports of abuse yearly. With about a quarter of a million MDWs currently working in Singapore, this equates to only about 👾1 reported case per 1,000 workers each year. Does this mean that such cases of abuse are rare? Unfortunately not. This is because research shows that many MDWs rarely come forward, which means that the actual number of abuse cases is likely much, much higher.
+	- 👾The consequences of abuse can be severe—ranging from physical assault and starvation, to mental harm and, in tragic cases, even ! death. 👾Beyond harming individuals, such cases also tarnish Singapore’s international reputation and may deter MDWs from working here, creating long-term labour shortages. This has already been observed in places like 👾Hong Kong, where highly publicised abuse cases discouraged MDWs from seeking employment.
+	- 👾These impacts show just how important it is to ensure that victims feel safe and empowered to report abuse. 👾If abuse continues to be underreported, victims still remain trapped in harmful situations, abusers go unpunished, 👾and the cycle of exploitation continues unchecked.
+	- 👾But even with such dire consequences, why do many MDWs still hesitate to report such cases of abuse? (transition to Ashley)
+- Speaker 2 - Ashley
+	- Good question, Jayden. Let me cover that. 👾Good morning assessors, I am Ashley, and today I will be uncovering why so many abuse cases go unreported.
+	- 👾Imagine this: An MDW works from 6.00 am to 9.00pm,👾 sending another family’s children to school, cleaning their home, and cooking their meals. Whilst the family enjoys their dinner of 👾healthy and nutritious food, she sits in another room, eating just instant noodles. Furthermore, 👾she’s scolded for every little slight. This mistreatment feels normal. 👾A necessary sacrifice, even. This is the  situation commonplace for many MDWs working in Singapore.
+	- 👾For many MDWs, the continued scolding makes mistreatment feel like punishment. Deserved punishment, even. Because maybe she was not paying enough attention, not doing her job right. Or maybe,👾this is just the way things are.👾 As such, abuse becomes invisible because it’s victim cannot even name it.  
+	- 👾But even when she does recognise the cruelty, fear tightens its grip. Speaking up can cost her everything. 👾Reporting might mean losing her job or being suspended, which means no more salary. For someone whose family relies on every dollar she earns, 👾silence feels like the only option. She swallows her suffering, because her children’s survival depends on her endurance.
+	- And for the few who decide to reach out? 👾The barriers grow higher. Most workers own a phone, yes. But in abusive households, the first thing to go is freedom. 👾Employers confiscate phones, cutting off lifelines to friends or hotlines. Others hover over every call, every message, making privacy impossible. Rest days are often given up for cash, leaving them without the opportunity to ask for help. 👾With no time, no privacy, and no safety net, where can she turn?
+	- 👾Abuse thrives in the shadows. We need to bring it to light, by educating them on their rights, and creating discreet and reliable ways for them to report abuse; 👾avenues no employer can silence. 👾But how can we do that? 
+- Speaker 3 - Tristan 
+	- Oh, I know how!  
+	- 👾 Good morning, assessors— I’m Tristan, and today, I’ll be taking you through our project. Let’s make this an engaging one.
+	- Building on what was just shared, I’ll give a quick overview of our strategies, touch on who might organise this initiative, and then zoom in on our first strategy — 👾Let’s Talk, Kakak!  
+	- And just to note, “Kakak” is how most Singaporeans address MDWs.
+	- 👾Our project runs on two strategies that work hand in hand.  
+	- 👾Strategy 1 focuses on outreach and training — meeting MDWs where they gather and helping them recognise mistreatment through interactive learning.  
+	- 👾Strategy 2 focuses on protection — giving them discreet tools, such as NOVA, to report abuse safely and quickly.
+	- 👾Together, these two strategies form a cycle: workers first learn what counts as mistreatment, then gain the confidence and channels to act when it happens.
+	- 👾For the organiser, we see this as a partnership between the ministry of man power also known as MOM and non-governmental organisations, NGOs. MOM provides the policy framework and enforcement, while NGOs bring grassroots networks and trust within the MDW community. This ensures both reach and credibility.
+	- 👾Now, let’s dive into Strategy 1 — Let’s Talk, Kakak!
+	- 👾To maximise outreach, the roadshows are held on Sunday afternoons, the usual day off for most MDWs. 👾Instead of asking them to travel, we bring the sessions to them — Lucky Plaza for Filipinos, Peninsula Plaza for Myanmar workers, and City Plaza for Indonesians. Meeting them in familiar spaces increases comfort and engagement.
+	- 👾The highlight of this strategy is the use of Virtual Reality.  
+	- Why VR? Because it’s immersive, interactive, and memorable. Workers learn by experiencing real-life scenarios safely.
+	- For example, they might compare a cramped storeroom to a proper bedroom and answer whether it’s acceptable. 👾A wrong answer flashes red, a correct one green, this simple visual feedback reinforces learning. Now let's have Ashley come up to demonstrate with me how this activity works.  
+	- 👾 T: So Ashley on the screen shows two different plate of rice which is the plate with adequate food ?
+	- A:Hmmm i think its this one. picks the wrong one 👾
+	- T: looks like u have picked the wrong choice now lets show u the right choice👾
+	- 👾T: So Ashley, now we have two different scenarios of employer interacting with mdws. which of this is considered abusive ?
+	- A: hmmm i think this is too aggressive (picks the correct one)👾
+	- T: congrats on picking the right choice! And thank you for participating in this activity 
+	- 👾By the end, workers don’t just read about abuse — they experience and practise recognising it. It’s interactive, empowering, and leaves a lasting impact.
+	- 👾But what if MDWs are still afraid to report, even when they know they’re being abused?
+- Speaker 4 - Guan Ming
+	- Actually, this fear is one of the biggest barriers preventing them from seeking help.
+	- 👾Good morning Assessor, I’m Guan Ming, and I’ll be presenting the second segment of our strategy 👾— which focuses on reassuring MDWs about their well-being when reporting abuse.
+	- 👾Many MDWs hesitate to report abuse because they worry their voices will be ignored, or worse, they face retaliatory actions against them by their employers
+	- 👾To address this, our roadshow begins with a short video that tells the story of a survivor. She shares how she faced abuse, overcame her fear, reached out for help, and eventually received support from the authorities.
+	- 👾By showing a real story, MDWs can see that they are not alone in facing abuse and that others like them have spoken up and received help. The video is also tailored to different languages based on the location of the roadshow. 👾At Lucky Plaza, where most MDWs are from the Philippines, it will be shown in Tagalog. At City Plaza, where many are from Indonesia, it will be shown in Bahasa Indonesia. At Peninsula Plaza, where many MDWs are from Myanmar, it will be shown in Burmese
+	- 👾Using their mother tongue makes the message more relatable and personal. This helps lower barriers to reporting and reassures them that the system is here to protect them. The goal is to give them the courage and confidence to speak up when abuse happens.
+	- 👾Once MDWs gain this confidence, the next challenge lies in how they can safely report abuse. Many face strict phone restrictions or lack privacy to make a call. 👾That’s where our second initiative comes in — introducing NOVA, a discreet reporting device disguised as a necklace.
+	- NOVA looks like a simple necklace, but with just 👾one press of a hidden button, it discreetly sends a help signal, ensuring support is always within reach.
+	- 👾To make it accessible, NOVA will be distributed through vending machines at the end of the roadshow — similar to those used during the COVID-19 pandemic for mask collection. MDWs can scan their work permit to collect one, and each device includes clear instructions in their native language on how to use NOVA.
+	- 👾Each NOVA also carries a unique serial number, allowing MOM to track distribution and provide quick assistance when activated.
+	- 👾So, by combining reassurance through survivor stories with empowerment through NOVA, our strategy addresses both the emotional and practical barriers that MDWs face when seeking help.
+	- 👾I have shared about the distribution of NOVA but how does it actually work?
+- Speaker 5 : Colette
+	- Good question Guan Ming,
+	- 👾Good afternoon assessors, I am Colette, and I will be taking you through the second feature, NOVA, before closing with our conclusion.
+	- Now, imagine this.  👾You are an MDW, trapped in your employer’s home. Your phone has been confiscated. You are shouted at daily, sometimes even hit when you make a mistake. You know the abuse will escalate and you need help — urgently. 👾But you can’t call. You can’t text. You can’t even whisper a word without risking further harm.
+	- For many MDWs, this isn’t just imagination. This is their reality.  👾And this is exactly where NOVA steps in.
+	- NOVA is a small, discreet abuse-reporting device. 👾Think of it as “Find My iPhone” — but instead of finding your phone, it protects lives. 
+	- 👾Using GPS, Bluetooth, and low-energy broadcasting, NOVA ensures accurate tracking even without Wi-Fi or mobile data.
+	- 👾Unlike traditional reporting methods — calling hotlines or dialling the police — NOVA removes the biggest danger: the employer discovering the report. With just two clicks, help is on the way.
+	- 👾Once activated, NOVA sends a direct signal to the Singapore Police Force. 
+	- 👾With 98 Neighbourhood Police Centres across the island, officers can identify the MDW’s location and dispatch help. 
+	- 👾On average, they can arrive in about 15 minutes — and in a crisis, those 15 minutes can mean the difference between harm and safety.
+	- In short, NOVA isn’t just a necklace. It is a silent lifeline. Fast. Discreet. Effective.
+	- 👾Together, these initiatives form a complete safety net — recognising abuse and reporting it safely. By combining education, empowerment, and technology, we aim to ensure that every MDW in Singapore feels seen, heard, and protected. 👾Because in the fight against abuse, silence should never be the only option.
+	- 👾As Martin Luther King Jr. once said, “Injustice anywhere is a threat to justice everywhere.” Abuse in the home is not a private matter — it is an injustice we must all confront.
+	- 👾So let us stand together to report abuse, stop abuse and protect lives. (bolded part everyone has to say)

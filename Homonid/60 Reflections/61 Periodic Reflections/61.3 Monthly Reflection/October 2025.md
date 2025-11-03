@@ -1,0 +1,1 @@
+- I can't believe it has already been 10 months since the start of 2025

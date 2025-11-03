@@ -1,0 +1,27 @@
+- OP
+	- Group ending was good
+	- GM transition statement is too long
+	- Vary transition statements
+	- Me: A little more hand gestures
+- General Feedback
+	- Speak louder during RTQ (J, A)
+- Q3
+	- We all have different definitions of root causes
+		- "Why MDWs don't report abuse" vs "Why others don't report MDWs?" vs "Why MDWs are mistreated"
+		- Must define clearly 
+		- Elaborate more on a few root causes
+	- Can be based on examples (New Information)
+	- 
+- Q6 
+	- Need to be clear about what you are measuring 
+	- Separate turnout rate and improvement in knowledge
+		- Mention what knowledge 
+		- Example of a question mentioned in the quiz (same set of scenarios)
+	- State time period 
+	- What is MOM likely to do if NOVA is successful?
+		- Increase production? Upgrade? Diversify to other target groups under their purview? 
+	- Significance of other countries (high rate of MDW abuse?)
+
+- AFIs
+	- Improve Q3 (More quality root causes vs quantity)
+	- 

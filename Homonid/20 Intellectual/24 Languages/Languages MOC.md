@@ -1,0 +1,23 @@
+This is a list of languages I'm planning to learn. The following legends is 
+- C - I plan to be around a C1-C2 level in these languages
+- B - I plan to be conversationally fluent in these languages
+- No marking - Just a quick perusal is fine (Learning for the shits and giggles)
+
+- Asian
+	- (C) Mandarin Chinese
+	- (C) Malay
+	- (C) Japanese
+	- (C) Arabic (Modern Standard)
+	- (C/B) Indonesian
+	- (B) Cantonese
+	- (B) 
+	- Mongolian
+- European
+	- (C) German
+	- (C) Dutch
+	- (C) French
+	- (B) Italian
+	- Romanian
+- African
+- American
+- 

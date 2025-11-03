@@ -1,0 +1,37 @@
+- Q1: $\text{A sequence is defined by }a_1=1\text{ and }a_{n+1}=a_n+n+1\text{. Find a closed-form equation to calculate the value of } a_n \text{ and determine the value of }a_{100}$ 
+	- Try to re-express $a_n$ in terms of $a_1$. 
+		- $a_2=a_1+1+1$
+		- $a_3=a_2+2+1=a_1+1+1+2+1=a_1+1+2+2(1)$ 
+		- $a_4=a_3+3+1=a_1+1+1+2+1+3+1=a_1+1+2+3+3(1)$ 
+		- From the above, it seems that the pattern is $a_n=a_1+T(n-1)+(n-1)(1)$, where $T(x)$ is the $x$th triangular number.
+	- Hence, the equation is $a_n=a_1+\frac{(n-1)(n-2)}{2}+(n-1)$. Substituting $a_1=1$ as given in the question, you will get $a_n=\frac{(n-1)(n-2)}{2}+n$. 
+	- By simply substituting $n=100$, $a_{100}=4951$. 
+- Q2: Show that there is no $x\in\mathbb{R}$  that solves the equation $\sqrt{3+x}+\sqrt{7-x}=5$. 
+	- Square both sides first
+		- $3+x+7-x+\sqrt{21+4x-x^2}=25$ 
+		- $\sqrt{21+4x-x^2}=15$ 
+	- Square both sides again
+		- $21+4x-x^2=225$ 
+		- $-204+4x-x^2=0$
+		- $x^2-4x+204=0$
+	- Find the discriminant of the above equation
+		- $D=(-4)^2-4(1)(204)<0$
+	- Since the discriminant is less than 0, there are no real solutions to the above equation and therefore there are no real numbers that solves $\sqrt{3+x}+\sqrt{7-x}=5$ 
+- Q3: Determine the numerical value of the following expression without the use of a calculator: $$\sum_{k=1}^3 \frac{\sin{\frac{k\pi}{12}}+\sin{\frac{(6-k)\pi}{12}}}{\cos{\frac{k\pi}{12}+\cos{\frac{(6-k)\pi}{12}}}}-\prod_{m=1}^{2}\frac{\tan{(\frac{\pi}{4}+\frac{m\pi}{12})-\tan{(\frac{\pi}{4}-\frac{m\pi}{12})}}}{{1+\tan{(\frac{\pi}{4}+\frac{m\pi}{12}})\tan{(\frac{\pi}{4}-\frac{m\pi}{12})}}}$$ 
+	- Firstly, note that the product is just the $\tan{(a\pm b)}=\frac{\tan{(a)}\pm \tan{(b)}}{1\mp\tan{(a)}\tan{(b)}}$ formula.
+		-  $$\prod_{m=1}^{2}\frac{\tan{(\frac{\pi}{4}+\frac{m\pi}{12})-\tan{(\frac{\pi}{4}-\frac{m\pi}{12})}}}{{1+\tan{(\frac{\pi}{4}+\frac{m\pi}{12}})\tan{(\frac{\pi}{4}-\frac{m\pi}{12})}}}=\prod_{m=1}^2\tan{\frac{m\pi}{6}}$$
+		- $$\prod_{m=1}^2\tan{\frac{m\pi}{6}}=\tan{\frac{\pi}{6}}\cdot\tan{\frac{\pi}{3}}=\frac{\sqrt{3}}{3}\cdot\sqrt{3}=1$$ 
+	- Secondly, i think there is some sum-to-product stuff going on in the sigma
+		- $$\sum_{k=1}^3 \frac{\sin{\frac{k\pi}{12}}+\sin{\frac{(6-k)\pi}{12}}}{\cos{\frac{k\pi}{12}+\cos{\frac{(6-k)\pi}{12}}}}=\sum_{k=1}^3 \frac{2\sin(\frac{\pi}{4})\cos{()}}{}$$
+- Q4: $\text{Prove that for every positive integer }n\text{, the number } n^4 + 4\text{ is a composite number, except for one value of }n$ 
+	- It is obvious by simple guess and check that n=1 produces a prime number, 5.
+	- Do a case-by-case basis via modular arithmetic and last digits
+		- Case 1: Even Numbers
+			- Let $n=2x, x\in\mathbb{Z}^+$. Then $n^4+4=(2x)^4+4=16x^4+4=4(4x^4+1)$. 
+			- Therefore, $n^4+4$ will always be composite for all even numbers n.
+		- Case 2: Last digit is 1, 3, 7 or 9
+			- If last digit is 1, 3, 7 or 9, $n^4$ will always end in 1
+			- Taking modulo 5, $n^4+4\pmod{5}\equiv 1+4\pmod{5}\equiv 0 \pmod{5}$. 
+			- Hence, numbers ending in 1, 3, 7 and 9 will always be composite as it will be always divisible by 5
+		- Case 3: Last digit is 5
+- Q5
